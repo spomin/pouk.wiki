@@ -1,5 +1,7 @@
 # Robert Reinhardt
 
+<small><b>29. junij 2021</b></small>
+
 Prav lepo je slišati/brati kaj od vas... Še lepše bi bilo iti na kako pivo, ko bomo spisali kaj o 50 letih (in preden bomo spet zaklenjeni doma).
 
 Kot je napisal Meži se ne kvalificiram za pisanje o letu 1971, kvečjemu kaj o malo kasnejšem obdobju in o tekmovanjih, pa morda o nastajanju slovenskega omrežja (pred internetom). Tokrat se počutim kar v redu, ker sem skoraj najmlajši na seznamu.
