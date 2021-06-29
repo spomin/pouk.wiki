@@ -1,5 +1,7 @@
 # Vladimir Batagelj
 
+<small><b>24. junij 2021</b></small>
+
 Sama pobuda se mi zdi zelo dobra.  Še bolje bi bilo, če bi nekaj podobnega storili že pred desetletjem. Imam pa nekaj pripomb.
 
 Naslov "50-letnica računalništva v Slo" se mi zdi vprašljiv. Res je, letos je 50 letnica konference IFIP, a računalništvo pri nas se ni pričelo z njo. Da smo jo dobili, je moralo računalništvo pri nas že prej pognati korenine. Npr. že nekaj let smo imeli konferenco FCIP, kasneje Informatica (od 1972 - takrat je bila 7. konferenca). Sam bi začetek računalništva pri nas postavil na 15. november 1962, ko je na IMFM začel z delom računalnik ZUSE. Torej bi naslednje leto imeli 60-letnico.
@@ -24,5 +26,15 @@ https://sdmi.si/files/strokovna_srecanja/30%20let%20kongres/MONOGRAFIJA%202del.p
     * Iskra Delta, Iskra telekomunikacije
     * O začetkih na IJS bi najbrž znali veliko povedati Marjan Špegel, Boštjan Vilfan in Andrej Jerman-Blažič
     * Zavod/Urad za statistiko !?
+
+lp,    Vlado
+
+<small><b>24. junij 2021</b></small>
+
+Tudi naslov "50-letnica poučevanja računalništva v Sloveniji" ni točen. Na nekaterih fakultetah so se predavali računalniški predmeti že pred letom 1971. V naslov bi bilo potrebno dodati še srednje šole - 50 let pouka računalništva v slovenskih srednjih šolah ?
+Ob 30-letnici smo pripravili pregled
+https://www.drustvo-informatika.si/fileadmin/dsi2001/sekcija_e/krapez_rajkovic_batagelj_wechtersbach.doc
+
+Če bo težišče na izobraževanju, bi bilo dobro povabiti še Tomaža Skulja, Rada Wechstersbacha, Iva Gerliča in Matijo Lokarja.
 
 lp,    Vlado
