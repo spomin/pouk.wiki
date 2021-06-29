@@ -13,9 +13,7 @@ po predstavitvi sem prejel več pripomb. Izidor Hafner mi je posredoval več pod
  
 
   * Na Fri so pred leti izdali pregled razvoja https://issuu.com/ulfri/docs/zbornik_fri20_web_100 .
-
-  * Prav tako lani na matematiki https://www.fmf.uni-lj.si/sl/zalozba/katalog/9/sto-let-matematike-in-fizike-na-univerzi-v-ljubljani/ .
-
+  * Prav tako lani na matematiki <br> https://www.fmf.uni-lj.si/sl/zalozba/katalog/9/sto-let-matematike-in-fizike-na-univerzi-v-ljubljani/ .
   * Tu je še nekaj oseb/virov, ki bi jih veljalo upoštevati:
     * Janez Štalec - Štabi https://web.math.pmf.unizg.hr/~stabi/ in drugi sodelavci računskega centra IMFM (Bohte, Kozak, Kovačič, Breška, ...)
     * Janez Stare - medicinska informatika  
