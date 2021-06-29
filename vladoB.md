@@ -32,7 +32,7 @@ lp,    Vlado
 <small><b>24. junij 2021</b></small>
 
 Tudi naslov "50-letnica poučevanja računalništva v Sloveniji" ni točen. Na nekaterih fakultetah so se predavali računalniški predmeti že pred letom 1971. V naslov bi bilo potrebno dodati še srednje šole - 50 let pouka računalništva v slovenskih srednjih šolah ?
-Ob 30-letnici smo pripravili pregled
+Ob 30-letnici smo pripravili pregled <br>
 https://www.drustvo-informatika.si/fileadmin/dsi2001/sekcija_e/krapez_rajkovic_batagelj_wechtersbach.doc
 
 Če bo težišče na izobraževanju, bi bilo dobro povabiti še Tomaža Skulja, Rada Wechstersbacha, Iva Gerliča in Matijo Lokarja.
