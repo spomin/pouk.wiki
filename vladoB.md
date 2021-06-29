@@ -20,7 +20,6 @@ po predstavitvi sem prejel več pripomb. Izidor Hafner mi je posredoval več pod
     * Janez Štalec - Štabi https://web.math.pmf.unizg.hr/~stabi/ in drugi sodelavci računskega centra IMFM (Bohte, Kozak, Kovačič, Breška, ...)
     * Janez Stare - medicinska informatika  
 https://sdmi.si/files/strokovna_srecanja/monografije/MONOGRAFIJA%20SDMI%20m.pdf
-
 https://sdmi.si/files/strokovna_srecanja/30%20let%20kongres/MONOGRAFIJA%202del.pdf
     * Maribor - fortran sem se učil iz učbenika, ki ga je napisal prof. Milan Kac
     * Intertrade, šola v  Radovljici
