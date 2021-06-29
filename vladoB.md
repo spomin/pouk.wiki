@@ -2,11 +2,7 @@
 
 Sama pobuda se mi zdi zelo dobra.  Še bolje bi bilo, če bi nekaj podobnega storili že pred desetletjem. Imam pa nekaj pripomb.
 
- 
-
 Naslov "50-letnica računalništva v Slo" se mi zdi vprašljiv. Res je, letos je 50 letnica konference IFIP, a računalništvo pri nas se ni pričelo z njo. Da smo jo dobili, je moralo računalništvo pri nas že prej pognati korenine. Npr. že nekaj let smo imeli konferenco FCIP, kasneje Informatica (od 1972 - takrat je bila 7. konferenca). Sam bi začetek računalništva pri nas postavil na 15. november 1962, ko je na IMFM začel z delom računalnik ZUSE. Torej bi naslednje leto imeli 60-letnico.
-
- 
 
 Ob 25. obletnici konference IFIP sem na IS obujal osebne spomine
 
@@ -16,9 +12,9 @@ po predstavitvi sem prejel več pripomb. Izidor Hafner mi je posredoval več pod
 
  
 
-Na Fri so pred leti izdali pregled razvoja https://issuu.com/ulfri/docs/zbornik_fri20_web_100 .
+  * Na Fri so pred leti izdali pregled razvoja https://issuu.com/ulfri/docs/zbornik_fri20_web_100 .
 
-Prav tako lani na matematiki https://www.fmf.uni-lj.si/sl/zalozba/katalog/9/sto-let-matematike-in-fizike-na-univerzi-v-ljubljani/ .
+  * Prav tako lani na matematiki https://www.fmf.uni-lj.si/sl/zalozba/katalog/9/sto-let-matematike-in-fizike-na-univerzi-v-ljubljani/ .
 
  
 
