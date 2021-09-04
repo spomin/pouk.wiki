@@ -18,10 +18,11 @@
   - MSWlogo
   - Eurologo
 - DIRI - Dopolnilno izobraževanje OŠ učiteljev
+- tekmovanja, knjiga, angl, prva olimpijada Nova Gorica
 - Pomoč pedagoški fakulteti (Učenje z računalnikom, Kombinatorična
   optimizacija); Koper
 - Komisija za učne načrte (Cokan, Kregar, ...) Informatika postane
-  maturitetni predmet
+  maturitetni predmet, matura
 - Internet - SIO - Trubar, interaktivna gradiva
 - Mirk - Alenka Adamič
 - Web 2.0 - Moodle
