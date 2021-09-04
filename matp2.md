@@ -8,6 +8,7 @@
   - računalniško izobraževanje matično na matematiki
     (2-predmetnost računalništvo z matematiko)
   - Cokan - gimnazija Vič, Zavod za šolstvo, DZS
+- IUC Dubrovnik - teoretično računalništvo - Dana Scott, Marko Petkovšek -> Bauer
 - Skuljeva skupina
   Raček, Petra, Ro
   Račkova knjižnica, programska oprema (Moj mikro - funkcije)
