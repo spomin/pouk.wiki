@@ -6,5 +6,6 @@
 - [Konrad Zuse](http://www.horst-zuse.homepage.t-online.de/index.html)
 - [Z 23 / Wikipedia](https://en.wikipedia.org/wiki/Z23_(computer))
 - [CER 10](https://www.academia.edu/36843346/CER_Computers_as_Weapons_of_Mass_Disruption_The_Yugoslav_Computer_Industry_in_the_1960s_Godi%C5%A1njak_za_dru%C5%A1tvenu_istoriju_XXIV_No._2_2017_99-123)
+- [Gogala](http://bijh-s.zrc-sazu.si/ABS/SI/ABS/Cont/52_2/ABS_52_2_Gogala_2009_7-20.pdf)
 
 
